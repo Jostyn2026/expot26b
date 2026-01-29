@@ -7,3 +7,10 @@ un crear
 repositorio 
 
 usando Git 
+
+por medio de 
+
+la consola de 
+
+gitbash
+
